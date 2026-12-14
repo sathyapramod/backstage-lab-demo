@@ -3,4 +3,6 @@ kind: Component
 metadata:
    name: github-lab-repo
 spec:
-  owner: team-a
+   type: service
+   lifecycle: experimental
+   owner: team-a
