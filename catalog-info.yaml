@@ -4,5 +4,6 @@ metadata:
    name: github-lab-repo
 spec:
    type: service
+   system: system:default/demo-lab
    lifecycle: experimental
    owner: team-a
